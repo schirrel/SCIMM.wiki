@@ -2,3 +2,4 @@
 * Linguagem de Programação: C++
 * Framework de Interface Gráfica: [Qt](http://www.qt.io/)
 * Biblioteca de Processamento de Imagens: [OpenCV](http://opencv.org/)
+* Widget de Plotagem de Grafico: [QCustomPlot](http://qcustomplot.com/)
